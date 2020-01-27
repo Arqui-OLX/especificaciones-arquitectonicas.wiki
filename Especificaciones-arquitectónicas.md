@@ -1,0 +1,1 @@
+[Especificaciones arquitectónicas](https://docs.google.com/document/d/1a0-C39tMOGPd8-Up017GPZt8C6wG-BIQsSEVNj6iUYY/edit?usp=sharing)
