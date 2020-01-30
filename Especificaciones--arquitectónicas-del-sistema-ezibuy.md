@@ -25,7 +25,7 @@
 
 El sistema Ezibuy es una aplicación para conocer productos que están a la venta. Entre las opciones que ofrecen se encuentran la posibilidad de  realizar una publicación de un producto específico,   ver una lista de los productos ya publicados, permitiendo filtrarlos  o buscarlos directamente, así como también la posibilidad de tener múltiples perfiles y crear una interacción entre usuarios por medio de un chat
 
-![](https://www.pngitem.com/pimgs/m/128-1280162_github-logo-png-cat-transparent-png.png)
+![elemento](https://photos.app.goo.gl/NsBLDTV2hy4u4Lut8)
 
 Especificaciones arquitectónicas del software
 
