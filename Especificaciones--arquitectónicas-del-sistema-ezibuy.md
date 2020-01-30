@@ -1,24 +1,24 @@
 # Información  para desarrolladores 
  
+***
 
-- ##  Juan Pablo Girón Bastidas
-- ##  Cristian Camilo Aguilera Polanco
-- ##  Cristian David Tafur Devia
-- ##  Cristian Yair Carreño León
-- ##  Luis Fernando Rodríguez Rojas
+
+- Juan Pablo Girón Bastidas
+- Cristian Camilo Aguilera Polanco
+- Cristian David Tafur Devia
+- Cristian Yair Carreño León
+- Luis Fernando Rodríguez Rojas
 
 
 
 # Tabla de contenido
 
-* Acerca del software......................................................3
-* Especificaciones Sprint 1................................................4
-* Especificaciones Sprint 1................................................4
-* Especificaciones Sprint 1................................................4
-* Especificaciones Sprint 1................................................4
-* Especificaciones Sprint 1................................................4
-
-
+* Acerca de  Ezibuy
+* Especificaciones Sprint 1
+* Especificaciones Sprint 2
+* Especificaciones Sprint 3
+* Especificaciones Sprint 4
+* Especificaciones Sprint 5
 
 
 # ¿Que es ezibuy?
@@ -36,5 +36,3 @@ Especificaciones arquitectónicas del software
 + [Sprint 5](https://drive.google.com/drive/folders/1VBbwn-zI6Y1H_RMXG3ZOQ7K1F7IySxnL)
 
  
-
-
